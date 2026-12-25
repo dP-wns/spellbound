@@ -1,0 +1,767 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		928D72353995FABB8857FDFA /* SpellMonitor.appex in Embed */ = {isa = PBXBuildFile; fileRef = 9D956CDD5CBF01BEDF2B406F /* SpellMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		EACDEADBA17BB7697A11A987 /* SpellShield.appex in Embed */ = {isa = PBXBuildFile; fileRef = 38F34542F49D27F2EDC5F548 /* SpellShield.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AA6156F609120DDC75222A07 /* SpellShieldAction.appex in Embed */ = {isa = PBXBuildFile; fileRef = F0385E965131B6D976431616 /* SpellShieldAction.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F4130608BCFF0E7E1E724F72 /* SpellReport.appex in Embed */ = {isa = PBXBuildFile; fileRef = 41400A459EE8B4641D71B5EE /* SpellReport.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D2E22B7D1D6DBD745347EAE6 /* SpellWidget.appex in Embed */ = {isa = PBXBuildFile; fileRef = A15BFFC3225D05BA08F954F3 /* SpellWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		13B4BBFFC27CFD9E4FFE66B5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A0C1991252A1F77C67E3FBBF;
+			remoteInfo = SpellMonitor;
+		};
+		3F4333BBB2C9AD1B2E3BEC36 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 709476A82C1EE6D24CA3BA88;
+			remoteInfo = SpellShield;
+		};
+		E911BD70EC10896313205756 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0968B75D805C40395249C4F9;
+			remoteInfo = SpellShieldAction;
+		};
+		FB6DDF9D12DA8C7AEAEADC17 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9FACC76A18BBFD1C5D019C6A;
+			remoteInfo = SpellReport;
+		};
+		740AE8271C58663857C1565F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E6ABE4CB81E81E3EDDA38A53;
+			remoteInfo = SpellWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		269605D45C104F12CBCDC8FB /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (928D72353995FABB8857FDFA, EACDEADBA17BB7697A11A987, AA6156F609120DDC75222A07, D2E22B7D1D6DBD745347EAE6, );
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2AF597A13D248E32CE39260 /* Embed ExtensionKit Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(EXTENSIONS_FOLDER_PATH)";
+			dstSubfolderSpec = 16;
+			files = (F4130608BCFF0E7E1E724F72, );
+			name = "Embed ExtensionKit Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		5A07B39B079D429B404E4D0F /* Spellbound.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Spellbound.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D956CDD5CBF01BEDF2B406F /* SpellMonitor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SpellMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		38F34542F49D27F2EDC5F548 /* SpellShield.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SpellShield.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F0385E965131B6D976431616 /* SpellShieldAction.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SpellShieldAction.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		41400A459EE8B4641D71B5EE /* SpellReport.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.extensionkit-extension"; includeInIndex = 0; path = SpellReport.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A15BFFC3225D05BA08F954F3 /* SpellWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SpellWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9ED04FAE301A5E3C802D4EEB /* Spellbound.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Spellbound.entitlements; sourceTree = "<group>"; };
+		58527AD239B92F8E3575805B /* Extension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Extension.entitlements; sourceTree = "<group>"; };
+		27DACB3684AC1F915507366F /* Widget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Widget.entitlements; sourceTree = "<group>"; };
+		244DF7CFAEAF264563E2B881 /* Monitor-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Monitor-Info.plist; sourceTree = "<group>"; };
+		844B1A0B1A273B80C9373BA7 /* Shield-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Shield-Info.plist; sourceTree = "<group>"; };
+		57FE195BB500E1D39E370518 /* ShieldAction-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = ShieldAction-Info.plist; sourceTree = "<group>"; };
+		63AD194FB701807D62B8EEE6 /* Widget-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Widget-Info.plist; sourceTree = "<group>"; };
+		7DCFF3DCE1D85B13FBAB37D4 /* Report-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Report-Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		027379FA0977A33B72632DE8 /* App */ = {isa = PBXFileSystemSynchronizedRootGroup; path = App; sourceTree = "<group>"; };
+		2CAAAAB80B903BE3ED26246B /* Shared */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Shared; sourceTree = "<group>"; };
+		06D3760B773E000087A61F16 /* Monitor */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Monitor; sourceTree = "<group>"; };
+		0F35924D1572ACAA20681D48 /* Shield */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Shield; sourceTree = "<group>"; };
+		BE6EAE5399ECC731ADAE831C /* ShieldAction */ = {isa = PBXFileSystemSynchronizedRootGroup; path = ShieldAction; sourceTree = "<group>"; };
+		3EEF7D8B7A3B439D41A876E3 /* Widget */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Widget; sourceTree = "<group>"; };
+		E0CA705B58A40E31BFDA22FC /* Report */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Report; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7BCCCE497AA012DCD2E0EAF8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		55EF0A473D605BCF8148DB68 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7FACF8D42A57DD4294256102 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C04F0E0412F42E22903E35D5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2A6491AA9225BCCB2BA7B27 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71AED4DBD44E570B1CA9533C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B731CEFC6751AAE0EC69B98 = {
+			isa = PBXGroup;
+			children = (027379FA0977A33B72632DE8 /* App */, 2CAAAAB80B903BE3ED26246B /* Shared */, 06D3760B773E000087A61F16 /* Monitor */, 0F35924D1572ACAA20681D48 /* Shield */, BE6EAE5399ECC731ADAE831C /* ShieldAction */, 3EEF7D8B7A3B439D41A876E3 /* Widget */, E0CA705B58A40E31BFDA22FC /* Report */, 5386A2EAF0036C0154CF9012 /* Config */, 86024CAD1E83101D97359D73 /* Products */, );
+			sourceTree = "<group>";
+		};
+		5386A2EAF0036C0154CF9012 /* Config */ = {
+			isa = PBXGroup;
+			children = (9ED04FAE301A5E3C802D4EEB, 58527AD239B92F8E3575805B, 27DACB3684AC1F915507366F, 244DF7CFAEAF264563E2B881, 844B1A0B1A273B80C9373BA7, 57FE195BB500E1D39E370518, 63AD194FB701807D62B8EEE6, 7DCFF3DCE1D85B13FBAB37D4, );
+			path = Config;
+			sourceTree = "<group>";
+		};
+		86024CAD1E83101D97359D73 /* Products */ = {
+			isa = PBXGroup;
+			children = (5A07B39B079D429B404E4D0F, 9D956CDD5CBF01BEDF2B406F, 38F34542F49D27F2EDC5F548, F0385E965131B6D976431616, 41400A459EE8B4641D71B5EE, A15BFFC3225D05BA08F954F3, );
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AF2E1FF4E58CD4DB1B47B0D0 /* Spellbound */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4132F69B986A244D2B8DB735;
+			buildPhases = (6634E4E6CF27A4DB3739CFE3, 7BCCCE497AA012DCD2E0EAF8, 50054D6B1C75A22C3200B9AF, 269605D45C104F12CBCDC8FB, B2AF597A13D248E32CE39260, );
+			buildRules = (
+			);
+			dependencies = (30B6181FE655F8F70D9773CB, 49890160CD05EE8C05C07077, 116681110654445485328139, 7706011852E262A2D5012ACE, 1D242132B5B4B2729532D10A, );
+			fileSystemSynchronizedGroups = (027379FA0977A33B72632DE8, 2CAAAAB80B903BE3ED26246B, );
+			name = Spellbound;
+			packageProductDependencies = (
+			);
+			productName = Spellbound;
+			productReference = 5A07B39B079D429B404E4D0F;
+			productType = "com.apple.product-type.application";
+		};
+		A0C1991252A1F77C67E3FBBF /* SpellMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4FE702194A1C5BFC7762F55A;
+			buildPhases = (ABBB24E0CDC30AA49D76D811, 55EF0A473D605BCF8148DB68, 6D8B3A6BBB6F7696E32CE006, );
+			buildRules = (
+			);
+			dependencies = ();
+			fileSystemSynchronizedGroups = (06D3760B773E000087A61F16, 2CAAAAB80B903BE3ED26246B, );
+			name = SpellMonitor;
+			packageProductDependencies = (
+			);
+			productName = SpellMonitor;
+			productReference = 9D956CDD5CBF01BEDF2B406F;
+			productType = "com.apple.product-type.app-extension";
+		};
+		709476A82C1EE6D24CA3BA88 /* SpellShield */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00D241911FB0E595C7580956;
+			buildPhases = (3BB297F4AB9559E933DE728F, 7FACF8D42A57DD4294256102, 0E76B72A8A6B3C0B243F8DE7, );
+			buildRules = (
+			);
+			dependencies = ();
+			fileSystemSynchronizedGroups = (0F35924D1572ACAA20681D48, 2CAAAAB80B903BE3ED26246B, );
+			name = SpellShield;
+			packageProductDependencies = (
+			);
+			productName = SpellShield;
+			productReference = 38F34542F49D27F2EDC5F548;
+			productType = "com.apple.product-type.app-extension";
+		};
+		0968B75D805C40395249C4F9 /* SpellShieldAction */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4644F20D95C7F214709B4F6;
+			buildPhases = (0D1CCC467271DBACCD3D0E3C, C04F0E0412F42E22903E35D5, FB9BD7FD71DC34C136A8134E, );
+			buildRules = (
+			);
+			dependencies = ();
+			fileSystemSynchronizedGroups = (BE6EAE5399ECC731ADAE831C, 2CAAAAB80B903BE3ED26246B, );
+			name = SpellShieldAction;
+			packageProductDependencies = (
+			);
+			productName = SpellShieldAction;
+			productReference = F0385E965131B6D976431616;
+			productType = "com.apple.product-type.app-extension";
+		};
+		9FACC76A18BBFD1C5D019C6A /* SpellReport */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AEEA9A96D7B3475656823FB7;
+			buildPhases = (75F66065BB9B915D99D13AA5, B2A6491AA9225BCCB2BA7B27, 6C7A1BF149FA481E9A5759FF, );
+			buildRules = (
+			);
+			dependencies = ();
+			fileSystemSynchronizedGroups = (E0CA705B58A40E31BFDA22FC, 2CAAAAB80B903BE3ED26246B, );
+			name = SpellReport;
+			packageProductDependencies = (
+			);
+			productName = SpellReport;
+			productReference = 41400A459EE8B4641D71B5EE;
+			productType = "com.apple.product-type.extensionkit-extension";
+		};
+		E6ABE4CB81E81E3EDDA38A53 /* SpellWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E33AE1BA2735787498D2AD5;
+			buildPhases = (4B2E56E0E55539D9BBC8703B, 71AED4DBD44E570B1CA9533C, F7A2E266C90F442CC2384B35, );
+			buildRules = (
+			);
+			dependencies = ();
+			fileSystemSynchronizedGroups = (3EEF7D8B7A3B439D41A876E3, 2CAAAAB80B903BE3ED26246B, );
+			name = SpellWidget;
+			packageProductDependencies = (
+			);
+			productName = SpellWidget;
+			productReference = A15BFFC3225D05BA08F954F3;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					AF2E1FF4E58CD4DB1B47B0D0 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					A0C1991252A1F77C67E3FBBF = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					709476A82C1EE6D24CA3BA88 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					0968B75D805C40395249C4F9 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					9FACC76A18BBFD1C5D019C6A = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					E6ABE4CB81E81E3EDDA38A53 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = 2D6CADEF21B99EA5E890ABE8;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, ko, );
+			mainGroup = 2B731CEFC6751AAE0EC69B98;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 86024CAD1E83101D97359D73 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (AF2E1FF4E58CD4DB1B47B0D0, A0C1991252A1F77C67E3FBBF, 709476A82C1EE6D24CA3BA88, 0968B75D805C40395249C4F9, 9FACC76A18BBFD1C5D019C6A, E6ABE4CB81E81E3EDDA38A53, );
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		50054D6B1C75A22C3200B9AF = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D8B3A6BBB6F7696E32CE006 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0E76B72A8A6B3C0B243F8DE7 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB9BD7FD71DC34C136A8134E = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6C7A1BF149FA481E9A5759FF = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A2E266C90F442CC2384B35 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6634E4E6CF27A4DB3739CFE3 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ABBB24E0CDC30AA49D76D811 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BB297F4AB9559E933DE728F = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0D1CCC467271DBACCD3D0E3C = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		75F66065BB9B915D99D13AA5 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4B2E56E0E55539D9BBC8703B = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		30B6181FE655F8F70D9773CB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A0C1991252A1F77C67E3FBBF /* SpellMonitor */;
+			targetProxy = 13B4BBFFC27CFD9E4FFE66B5 /* PBXContainerItemProxy */;
+		};
+		49890160CD05EE8C05C07077 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 709476A82C1EE6D24CA3BA88 /* SpellShield */;
+			targetProxy = 3F4333BBB2C9AD1B2E3BEC36 /* PBXContainerItemProxy */;
+		};
+		116681110654445485328139 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0968B75D805C40395249C4F9 /* SpellShieldAction */;
+			targetProxy = E911BD70EC10896313205756 /* PBXContainerItemProxy */;
+		};
+		7706011852E262A2D5012ACE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9FACC76A18BBFD1C5D019C6A /* SpellReport */;
+			targetProxy = FB6DDF9D12DA8C7AEAEADC17 /* PBXContainerItemProxy */;
+		};
+		1D242132B5B4B2729532D10A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E6ABE4CB81E81E3EDDA38A53 /* SpellWidget */;
+			targetProxy = 740AE8271C58663857C1565F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FA9139DD8B03E3F922556BF8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+			};
+			name = Debug;
+		};
+		FFE2104CCFAB79205AC64460 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		72FB3ED29B4639D83EC5DB14 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Spellbound.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.spellbound;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Spellbound;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+			};
+			name = Debug;
+		};
+		191734982F22ABEBB64A1AE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Spellbound.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.spellbound;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Spellbound;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+			};
+			name = Release;
+		};
+		9955D74A91C4D47DF2F3393F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Extension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.spellbound.monitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Spellbound;
+				INFOPLIST_FILE = Config/Monitor-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+			};
+			name = Debug;
+		};
+		36C0305514626AD4245BD9D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Extension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.spellbound.monitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Spellbound;
+				INFOPLIST_FILE = Config/Monitor-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+			};
+			name = Release;
+		};
+		D0CE93A9F48B67A6198B2726 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Extension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.spellbound.shield;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Spellbound;
+				INFOPLIST_FILE = Config/Shield-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+			};
+			name = Debug;
+		};
+		8905FAA01F1C0A532C6FB0B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Extension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.spellbound.shield;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Spellbound;
+				INFOPLIST_FILE = Config/Shield-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+			};
+			name = Release;
+		};
+		7B0A71F73EC1466869D142A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Extension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.spellbound.shieldaction;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Spellbound;
+				INFOPLIST_FILE = Config/ShieldAction-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+			};
+			name = Debug;
+		};
+		A388466C59C74ABA7DF96468 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Extension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.spellbound.shieldaction;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Spellbound;
+				INFOPLIST_FILE = Config/ShieldAction-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+			};
+			name = Release;
+		};
+		BB45FD823BB742E3B39EFCF8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Extension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.spellbound.report;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Spellbound;
+				INFOPLIST_FILE = Config/Report-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+			};
+			name = Debug;
+		};
+		D6370259BA7DDFC91A2640C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Extension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.spellbound.report;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Spellbound;
+				INFOPLIST_FILE = Config/Report-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+			};
+			name = Release;
+		};
+		349A7CDD7B5757405FB475F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Widget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.spellbound.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Spellbound;
+				INFOPLIST_FILE = Config/Widget-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+			};
+			name = Debug;
+		};
+		35FD30AF9D1354CC59CEA9A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Widget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.spellbound.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Spellbound;
+				INFOPLIST_FILE = Config/Widget-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2D6CADEF21B99EA5E890ABE8 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (FA9139DD8B03E3F922556BF8, FFE2104CCFAB79205AC64460, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4132F69B986A244D2B8DB735 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (72FB3ED29B4639D83EC5DB14, 191734982F22ABEBB64A1AE0, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4FE702194A1C5BFC7762F55A = {
+			isa = XCConfigurationList;
+			buildConfigurations = (9955D74A91C4D47DF2F3393F, 36C0305514626AD4245BD9D4, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00D241911FB0E595C7580956 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (D0CE93A9F48B67A6198B2726, 8905FAA01F1C0A532C6FB0B6, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4644F20D95C7F214709B4F6 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (7B0A71F73EC1466869D142A2, A388466C59C74ABA7DF96468, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AEEA9A96D7B3475656823FB7 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (BB45FD823BB742E3B39EFCF8, D6370259BA7DDFC91A2640C4, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2E33AE1BA2735787498D2AD5 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (349A7CDD7B5757405FB475F0, 35FD30AF9D1354CC59CEA9A2, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
